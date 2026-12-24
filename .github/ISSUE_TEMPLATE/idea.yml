@@ -1,0 +1,8 @@
+name: Idea / Öneri
+description: Something Island could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: "What would you like, and when would you use it? / Ne istersin, ne zaman kullanırsın?"}
+    validations: {required: true}

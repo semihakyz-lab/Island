@@ -1,0 +1,19 @@
+Island
+Copyright (c) 2026 semihakyz-lab. All rights reserved.
+Freeware, see LICENSE.
+
+- Weather data by Open-Meteo.com, CC BY 4.0
+- Interface symbols are SF Symbols, drawn by macOS itself.
+- The icon is drawn by a program of its own, every sound is computed by
+  the app while it runs. No sound, image or code of another app is included.
+- The greeting uses the handwriting strokes that macOS keeps for its own
+  "hello". They are read on the Mac where Island runs and are not included.
+- Color books are read from files already on the Mac. None are included.
+  PANTONE is a trademark of Pantone LLC; Island is not affiliated with it.
+- AirPods status is read from macOS's own report and, if switched on, from the
+  unencrypted start of the message AirPods broadcast.
+- Screen brightness is read with DisplayServices, a macOS framework without
+  public documentation. If it is missing, only that indicator is missing.
+
+Dynamic Island, macOS, AirPods and AirDrop are trademarks of Apple Inc. Island is not
+made or endorsed by Apple.

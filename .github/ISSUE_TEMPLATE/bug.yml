@@ -1,0 +1,19 @@
+name: Bug report / Hata bildirimi
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: "What happened? / Ne oldu?", description: "What did you do, what did you expect, what did you see? A screenshot helps; hide anything private first."}
+    validations: {required: true}
+  - type: input
+    id: island
+    attributes: {label: "Island version / Island sürümü", placeholder: "1.4.0"}
+    validations: {required: true}
+  - type: input
+    id: mac
+    attributes: {label: "Mac and macOS version / Mac modeli ve macOS sürümü", placeholder: "MacBook Air M2, macOS 15.8"}
+    validations: {required: true}
+  - type: dropdown
+    id: area
+    attributes: {label: "Area / Bölüm", options: [Now playing, Browser player, Timer or shelf, Clipboard, Calendar, Weather or snow, Notifications, Colour, AirPods, Screen recording, Voice, Shortcut ring, Install or remove, Other]}
