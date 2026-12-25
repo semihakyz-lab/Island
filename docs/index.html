@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Island’ı ilk kez aç</title>
+<meta name="claude:search" content="A step-by-step guide in Turkish and English for opening the Island installer on a Mac the first time, when macOS stops it. Drawn macOS windows show which button to press, and one button opens the right page of System Settings. Also known as an Open Anyway or Gatekeeper help page.">
+<meta name="description" content="How to open Island the first time on macOS.">
+<style>
+:root{color-scheme:dark;--night:#1b1a3f;--dusk:#4a4a86;--plum:#6f5184;--coral:#e79a8b;--ink:#fff;--soft:#d9d5ec;--card:#26224a;--blue:#0a6cff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Roboto,sans-serif;overflow-x:clip}
+html[data-l=tr] [lang=en],html[data-l=en] [lang=tr]{display:none}
+.band{padding-inline:max(5vw,16px)}.in{max-width:1080px;margin:auto}
+header{background:linear-gradient(#1f2450,#4a4a86 55%,#e79a8b 130%);position:relative;padding-block:20px 0;overflow:hidden}
+nav{display:flex;align-items:center;gap:12px;font-weight:650}nav img{width:40px;height:40px}nav span{flex:1}
+nav button{font:inherit;font-weight:500;color:#fff;background:#ffffff24;border:0;border-radius:22px;height:44px;padding:0 18px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(70px,10vw,130px);position:relative;z-index:1}
+h1{font-size:clamp(34px,5.2vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,32px);line-height:1.12;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+p{margin:0 0 14px;max-width:34em}header p{color:#f1eefb}
+.hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(60px,10vw,130px);display:block}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 26px;border-radius:16px;background:#fff;color:#1b1a3f;font-weight:700;font-size:18px;line-height:1.2;text-decoration:none;box-shadow:0 10px 30px #0005}
+.go:hover{background:#fff1ec}.go:active{transform:scale(.98)}
+a{color:#ffc4b6}:focus-visible{outline:3px solid #ffc4b6;outline-offset:3px}
+.small{font-size:15px;color:var(--soft)}
+.step{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(22px,5vw,72px);align-items:center;padding-block:clamp(34px,5vw,64px);border-top:1px solid #ffffff1c}
+.step:first-child{border:0}.main{background:var(--plum)}.main .step{border:0}.main .small{color:#f0e6f3}
+/* drawn macOS windows */
+.shot{display:grid;place-items:center;padding:clamp(20px,4vw,40px) 16px;border-radius:24px;background:linear-gradient(160deg,#3d3f7c,#b87a8d)}
+.main .shot{background:linear-gradient(160deg,#2c2a5c,#4a4a86)}
+.alert{width:min(270px,100%);background:#2f2e38;border-radius:22px;padding:22px 18px 16px;text-align:center;font-size:13px;line-height:1.35;box-shadow:0 18px 50px #0007,inset 0 0 0 1px #ffffff26;color:#fff}
+.alert b{display:block;font-size:15px;margin:8px 0}.alert svg{width:56px;height:52px}.alert img{width:56px;height:56px}
+.alert i{display:block;font-style:normal;font-weight:600;border-radius:9px;padding:7px;margin-top:8px;background:#5b5a66}
+.alert i.b{background:var(--blue)}
+.press{position:relative;margin-block:14px 5px!important;box-shadow:0 0 0 3px #ffc4b6,0 0 0 7px #ffc4b640}
+.set{width:min(430px,100%);background:#26252d;border-radius:14px;box-shadow:0 18px 50px #0007,inset 0 0 0 1px #ffffff22;font-size:13px;line-height:1.4;overflow:hidden}
+.set>div{padding:12px 16px}.set .bar{display:flex;gap:7px;align-items:center;font-weight:650;font-size:14px;background:#302f38}
+.set .bar u{width:11px;height:11px;border-radius:50%;background:#ff5f57}.set .bar u+u{background:#febc2e}.set .bar u+u+u{background:#28c840;margin-right:8px}
+.set .sec{font-weight:650;font-size:14px;padding-bottom:0}.box{margin:12px 16px 18px;padding:0!important;border-radius:10px;background:#34333d}
+.box p{margin:0;padding:11px 13px;max-width:none}.box .r{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #ffffff17}
+.box .r span{flex:1}.box em{font-style:normal;color:#c9c6d6;white-space:nowrap}
+.box i.press{margin:0!important}.box i{font-style:normal;font-weight:600;background:#696874;border-radius:7px;padding:5px 12px;white-space:nowrap}
+.warn{display:none;background:#ffffff1f;border-radius:12px;padding:10px 14px;margin-top:14px;font-size:15px}
+html.away .warn{display:block}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:14px clamp(24px,5vw,72px);padding-block:clamp(34px,5vw,64px)}
+h3{font-size:19px;margin:0 0 6px}.more p{color:var(--soft)}
+footer{background:#121130;padding-block:26px;font-size:14px;color:var(--soft)}
+@media(max-width:760px){.hero,.step,.more{grid-template-columns:minmax(0,1fr)}.go{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>document.documentElement.dataset.l=/^tr/i.test(navigator.language||"")?"tr":"en"</script>
+<header class="band">
+ <div class="in">
+  <nav><img src="data:image/webp;base64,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" alt=""><span>Island</span><button id="lang" type="button"><b lang="tr" style="font-weight:500">English</b><b lang="en" style="font-weight:500">Türkçe</b></button></nav>
+  <div class="hero">
+   <div>
+    <h1><span lang="tr">Mac’in Island’ı durdurdu mu? Üç adımda aç.</span><span lang="en">Did your Mac stop Island? Open it in three steps.</span></h1>
+    <p lang="tr">Bu uyarı virüs bulundu demek değil. Island henüz Apple’a onaylatılmadığı için macOS ilk açılışta senden izin ister. Bunu her kurulum dosyası için bir kez yaparsın.</p>
+    <p lang="en">The warning does not mean a virus was found. Island is not notarised by Apple yet, so macOS asks for your permission the first time. You do this once for each installer you download.</p>
+    <p class="small" lang="tr">Island’ı daha indirmedin mi? <a href="https://github.com/semihakyz-lab/Island/releases/latest/download/Island.zip">Island.zip dosyasını indir</a></p>
+    <p class="small" lang="en">Don’t have Island yet? <a href="https://github.com/semihakyz-lab/Island/releases/latest/download/Island.zip">Download Island.zip</a></p>
+   </div>
+   <div class="alert" style="justify-self:center;width:min(300px,100%)" role="img" aria-label="“Island Kurulum” Açılmadı / Not Opened">
+    <svg viewBox="0 0 64 58" aria-hidden="true"><path d="M27 5Q32-2 37 5L61 48Q64 56 56 56H8Q0 56 3 48Z" fill="#fff"/><path d="M28.500 9Q32 4 35.500 9L57 48Q59 52 54 52H10Q5 52 7 48Z" fill="#ffc52b"/><path d="M29 20h6l-1.300 17h-3.400z" fill="#fff"/><circle cx="32" cy="43" r="3.200" fill="#fff"/></svg>
+    <b lang="tr">“Island Kurulum” Açılmadı</b><b lang="en">“Island Kurulum” Not Opened</b>
+    <span lang="tr">Apple, “Island Kurulum” öğesinin Mac’inize zarar verebilecek bir kötü amaçlı yazılım içermediğini doğrulayamadı.</span><span lang="en">Apple could not verify “Island Kurulum” is free of malware that may harm your Mac.</span>
+    <i class="b"><span lang="tr">Çöp Sepeti’ne Taşı</span><span lang="en">Move to Trash</span></i><i><span lang="tr">Bitti</span><span lang="en">Done</span></i>
+   </div>
+  </div>
+ </div>
+ <svg class="hills" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60C180 10 330 20 520 55S880 90 1200 25V130H0Z" fill="#6f5184"/><path d="M0 85C200 50 360 110 600 85S960 60 1200 80V130H0Z" fill="#463a6e"/><path d="M0 112C260 70 420 130 700 106S1040 100 1200 116V130H0Z" fill="#1b1a3f"/></svg>
+</header>
+<main>
+ <section class="band"><div class="in">
+  <div class="step">
+   <div>
+    <h2><span lang="tr">1. Dosyayı aç, “Bitti”ye bas</span><span lang="en">1. Open the file, press “Done”</span></h2>
+    <p lang="tr"><b>Island Kurulum</b>’a çift tıkla. Uyarı çıkınca <b>Bitti</b>’ye bas. Mavi düğmeye basma, o dosyayı çöpe atar.</p>
+    <p lang="en">Double-click <b>Island Kurulum</b> (Turkish for “Island Setup”). When the warning appears, press <b>Done</b>. Leave the blue button alone: it throws the file away.</p>
+    <p class="small" lang="tr">Bu adımı atlama: “Yine de Aç” düğmesi ancak dosyayı bir kez açmayı denedikten sonra görünür.</p>
+    <p class="small" lang="en">Don’t skip this: “Open Anyway” only shows up after you have tried to open the file once.</p>
+   </div>
+   <div class="shot"><div class="alert" aria-hidden="true">
+    <svg viewBox="0 0 64 58" aria-hidden="true"><path d="M27 5Q32-2 37 5L61 48Q64 56 56 56H8Q0 56 3 48Z" fill="#fff"/><path d="M28.500 9Q32 4 35.500 9L57 48Q59 52 54 52H10Q5 52 7 48Z" fill="#ffc52b"/><path d="M29 20h6l-1.300 17h-3.400z" fill="#fff"/><circle cx="32" cy="43" r="3.200" fill="#fff"/></svg>
+    <b lang="tr">“Island Kurulum” Açılmadı</b><b lang="en">“Island Kurulum” Not Opened</b>
+    <i class="b"><span lang="tr">Çöp Sepeti’ne Taşı</span><span lang="en">Move to Trash</span></i><i class="press"><span lang="tr">Bitti</span><span lang="en">Done</span></i>
+   </div></div>
+  </div>
+ </div></section>
+ <section class="band main" id="ac"><div class="in">
+  <div class="step">
+   <div>
+    <h2><span lang="tr">2. Ayarları aç, “Yine de Aç”a bas</span><span lang="en">2. Open Settings, press “Open Anyway”</span></h2>
+    <p lang="tr">Düğme seni doğru sayfaya götürür. Tarayıcı sorarsa izin ver. Sayfanın <b>en altında</b> Island Kurulum’un yanındaki <b>Yine de Aç</b>’a bas.</p>
+    <p lang="en">This button takes you to the right page. If the browser asks, allow it. <b>At the very bottom</b>, press <b>Open Anyway</b> next to Island Kurulum.</p>
+    <a class="go" id="open" href="x-apple.systempreferences:com.apple.preference.security?Security"><span lang="tr">Gizlilik ve Güvenlik’i aç</span><span lang="en">Open Privacy &amp; Security</span></a>
+    <div class="warn"><span lang="tr">Bu düğme yalnız Mac’te çalışır. Sayfayı Mac’inde aç.</span><span lang="en">This button only works on a Mac. Open this page on yours.</span></div>
+    <p class="small" style="margin-top:16px" lang="tr">Açılmadıysa: Apple menüsü › Sistem Ayarları › Gizlilik ve Güvenlik.</p>
+    <p class="small" style="margin-top:16px" lang="en">Nothing happened? Apple menu › System Settings › Privacy &amp; Security.</p>
+   </div>
+   <div class="shot"><div class="set" aria-hidden="true">
+    <div class="bar"><u></u><u></u><u></u><span lang="tr">Gizlilik ve Güvenlik</span><span lang="en">Privacy &amp; Security</span></div>
+    <div class="sec"><span lang="tr">Güvenlik</span><span lang="en">Security</span></div>
+    <div class="box">
+     <p lang="tr">“Island Kurulum”, Mac’inizi korumak için engellendi.</p><p lang="en">“Island Kurulum” was blocked to protect your Mac.</p>
+     <p class="r"><span></span><i class="press"><span lang="tr">Yine de Aç</span><span lang="en">Open Anyway</span></i></p>
+    </div>
+   </div></div>
+  </div>
+ </div></section>
+ <section class="band"><div class="in">
+  <div class="step">
+   <div>
+    <h2><span lang="tr">3. Onayla, sonra “Kur”a bas</span><span lang="en">3. Confirm, then press “Install”</span></h2>
+    <p lang="tr">macOS bir kez daha sorar: yine <b>Yine de Aç</b>’a bas ve Mac parolanı yaz ya da parmağını okut. Kurulum açılır, <b>Kur</b>’a bas. Hepsi bu.</p>
+    <p lang="en">macOS asks once more: press <b>Open Anyway</b> again and enter your Mac password or use Touch ID. Setup opens. Press <b>Install</b>, and you are done.</p>
+    <p class="small" lang="tr">Parolanı macOS ister, Island değil. Island onu göremez.</p>
+    <p class="small" lang="en">It is macOS asking for the password, not Island. Island never sees it.</p>
+   </div>
+   <div class="shot"><div class="alert" aria-hidden="true">
+    <svg viewBox="0 0 64 58" aria-hidden="true"><path d="M27 5Q32-2 37 5L61 48Q64 56 56 56H8Q0 56 3 48Z" fill="#fff"/><path d="M28.500 9Q32 4 35.500 9L57 48Q59 52 54 52H10Q5 52 7 48Z" fill="#ffc52b"/><path d="M29 20h6l-1.300 17h-3.400z" fill="#fff"/><circle cx="32" cy="43" r="3.200" fill="#fff"/></svg>
+    <b lang="tr">“Island Kurulum” açılsın mı?</b><b lang="en">Open “Island Kurulum”?</b>
+    <i><span lang="tr">Çöp Sepeti’ne Taşı</span><span lang="en">Move to Trash</span></i><i class="press"><span lang="tr">Yine de Aç</span><span lang="en">Open Anyway</span></i><i style="margin-top:14px"><span lang="tr">Bitti</span><span lang="en">Done</span></i>
+   </div></div>
+  </div>
+ </div></section>
+ <section class="band" style="background:#26224a"><div class="in more">
+  <div><h3><span lang="tr">“Yine de Aç” görünmüyor</span><span lang="en">I can’t see “Open Anyway”</span></h3>
+   <p lang="tr">Sayfayı en alta kaydır. Yine yoksa dosyayı bir kez daha çift tıkla, <b>Bitti</b>’ye bas ve ayarlara dön; düğme bir süre sonra kaybolur.</p>
+   <p lang="en">Scroll to the very bottom. Still not there? Double-click the file again, press <b>Done</b> and go back to Settings; the button goes away after a while.</p></div>
+  <div><h3><span lang="tr">macOS 14 ya da daha eski</span><span lang="en">macOS 14 or earlier</span></h3>
+   <p lang="tr">Daha kısa yol: dosyaya sağ tıkla, <b>Aç</b>’ı seç, sonra yine <b>Aç</b>’a bas.</p>
+   <p lang="en">There is a shorter way: right-click the file, choose <b>Open</b>, then press <b>Open</b> again.</p></div>
+  <div><h3><span lang="tr">Dosyanın doğru olduğundan emin ol</span><span lang="en">Make sure it is the real file</span></h3>
+   <p lang="tr">Yalnız <a href="https://github.com/semihakyz-lab/Island/releases/latest">Island’ın sürüm sayfasından</a> indirdiğin dosyaya izin ver. Başka yerden geldiyse açma.</p>
+   <p lang="en">Only allow a file you got from <a href="https://github.com/semihakyz-lab/Island/releases/latest">Island’s release page</a>. If it came from anywhere else, don’t open it.</p></div>
+  <div><h3><span lang="tr">Hâlâ olmuyor mu?</span><span lang="en">Still stuck?</span></h3>
+   <p lang="tr"><a href="https://github.com/semihakyz-lab/Island/issues/new/choose">Buradan yaz</a>, macOS sürümünü ve ekranda ne gördüğünü ekle.</p>
+   <p lang="en"><a href="https://github.com/semihakyz-lab/Island/issues/new/choose">Tell us here</a>, with your macOS version and what you see.</p></div>
+ </div></section>
+</main>
+<footer class="band"><div class="in"><span lang="tr">Pencereler çizimdir, senin Mac’inde biraz farklı görünebilir. Island’ın Apple ile bağı yoktur.</span><span lang="en">The windows are drawings and may look a little different on your Mac. Island is not affiliated with Apple.</span></div></footer>
+<script>{
+ const r=document.documentElement,set=l=>{r.dataset.l=r.lang=l;document.title=l=="tr"?"Island’ı ilk kez aç":"Open Island the first time"};
+ set(new URLSearchParams(location.search).get("l")=="tr"?"tr":location.search.includes("l=en")?"en":r.dataset.l);
+ document.getElementById("lang").onclick=()=>set(r.dataset.l=="tr"?"en":"tr");
+ if(!/Macintosh/.test(navigator.userAgent)||navigator.maxTouchPoints>1)r.classList.add("away");
+}</script>
+</body>
+</html>
