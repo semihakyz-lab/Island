@@ -60,7 +60,7 @@ All of them can be changed.
 ## Install
 
 1. [Download Island.zip](https://github.com/semihakyz-lab/Island/releases/latest/download/Island.zip) and open it. You get one file, **Island Kurulum** (Turkish for "Island Setup").
-2. Open it. **macOS will stop you the first time**, because Island is not notarised by Apple yet. If you trust it, go to **System Settings › Privacy & Security**, scroll down and press **Open Anyway**. On macOS 14 and earlier you can also Control-click the file and choose **Open**.
+2. Open it. **macOS will stop you the first time**, because Island is not notarised by Apple yet. If you trust it, go to **System Settings › Privacy & Security**, scroll down and press **Open Anyway**. On macOS 14 and earlier you can also Control-click the file and choose **Open**. The **[illustrated guide](https://semihakyz-lab.github.io/Island/?l=en)** shows each step and opens the right settings page for you.
 3. Press **Install**.
 
 **Remove** in the same file deletes everything again, permissions included.

@@ -28,7 +28,7 @@ Island, ekranının üstünü küçük, canlı bir yere çevirir. Çentikli MacB
 ## Kurulum
 
 1. [Island.zip](https://github.com/semihakyz-lab/Island/releases/latest/download/Island.zip) dosyasını indir ve aç, içinden **Island Kurulum** çıkar.
-2. Dosyayı aç. Island henüz Apple tarafından noter onaylı olmadığı için **macOS ilk seferde durdurur**. Güveniyorsan **Sistem Ayarları › Gizlilik ve Güvenlik** bölümünde en alta inip **Yine de Aç**'a bas.
+2. Dosyayı aç. Island henüz Apple tarafından noter onaylı olmadığı için **macOS ilk seferde durdurur**. Güveniyorsan **Sistem Ayarları › Gizlilik ve Güvenlik** bölümünde en alta inip **Yine de Aç**'a bas. **[Resimli rehber](https://semihakyz-lab.github.io/Island/?l=tr)** adımları gösterir ve doğru ayarı senin için açar.
 3. **Kur**'a bas. Aynı dosyadaki **Kaldır**, verilen izinler dahil her şeyi siler.
 
 ## Destek ol
